@@ -14,4 +14,4 @@ COPY . .
  
 RUN mkdir -p /data
  
-EXPOSE 8000
+CMD ["gunicorn", "--bind", "0.0.0.0:8000", "yourproject.wsgi:application"]

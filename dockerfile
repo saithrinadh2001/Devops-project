@@ -14,4 +14,4 @@ COPY . .
  
 RUN mkdir -p /data
  
-CMD ["gunicorn", "--bind", "0.0.0.0:8000", "mysite.wsgi:application"]
+CMD ["gunicorn", "--bind", "0.0.0.0:8000", "todoApp.wsgi:application"]
